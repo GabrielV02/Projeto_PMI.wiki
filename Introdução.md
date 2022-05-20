@@ -1,4 +1,4 @@
-1. ### MOTIVAÇÃO
+##  MOTIVAÇÃO
 
 ***
 Esta seção descreve a situação atual do negócio a ser explorado pelo projeto e o impacto que a nova solução irá prover.
